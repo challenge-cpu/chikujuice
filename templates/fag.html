@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Too Easy</title>
+    <style>
+        body {
+            background-color: #1a1a1a;
+            color: #ffffff;
+            font-family: 'Courier New', monospace;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        h1 {
+            font-size: 2em;
+            color: #e60000;
+            text-transform: uppercase;
+        }
+        .flag {
+            font-size: 1.5em;
+            color: #00cc00;
+            margin: 20px 0;
+        }
+        .btn {
+            background-color: #e60000;
+            border: none;
+            color: #fff;
+            padding: 10px 20px;
+            font-family: 'Courier New', monospace;
+            cursor: pointer;
+            text-transform: uppercase;
+        }
+        #gif {
+            display: none;
+            margin-top: 20px;
+            width: 200px; /* Set a smaller fixed width */
+            height: auto; /* Maintain aspect ratio */
+        }
+        .gif-container {
+            display: flex;
+            justify-content: center; /* Center the GIF horizontally */
+        }
+    </style>
+    <script>
+        function copyFlag() {
+            const flag = "CyberX{esy_pesy}";
+            navigator.clipboard.writeText(flag);
+            document.getElementById("gif").style.display = "block";
+        }
+    </script>
+</head>
+<body>
+    <h1>Easy Mode</h1>
+    <p class="flag">CTF{esy_pesy}</p>
+    <button class="btn" onclick="copyFlag()">Copy</button>
+    <div class="gif-container">
+        <img id="gif" src="/static/haha.gif" alt="Haha GIF">
+    </div>
+</body>
+</html>
