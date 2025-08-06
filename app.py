@@ -3,7 +3,7 @@ import base64
 
 app = Flask(__name__)
 app.config['SECRET_KEY'] = 'squid-ctf-2025'
-app.config['FLAG'] = base64.b64encode(b"CyberX{SquidHacker2025}").decode('utf-8')
+app.config['FLAG'] = base64.b64encode(b"ctf7{SquidHacker2025}").decode('utf-8')
 
 @app.route('/')
 def home():
@@ -32,4 +32,5 @@ def fake_gameover():
     return render_template('fake.html', fake_flag="CyberX{Eliminated}")
 
 if __name__ == '__main__':
+
     app.run(debug=True, host='0.0.0.0', port=5000)
